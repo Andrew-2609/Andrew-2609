@@ -4,7 +4,7 @@
 
 # Andrew Monteiro
 
-### Software Engineer [@TRACTIAN](https://tractian.com/en)
+### Senior Software Engineer [@Qubika](https://qubika.com/)
 
 <img src="https://raw.githubusercontent.com/Andrew-2609/mec-man/main/logo-gif.gif" alt="Mec-Man logo" width="100" height="100" />
 
@@ -28,7 +28,7 @@
 
   🥇 Leadership
 
-- 🗺 I **speak** *Portuguese* and *English*, and I'm currently **learning** *German*
+- 🗺 I **speak** *Portuguese* and *English*, and I'm currently **learning** *Japanese* and *Spanish*
 - 🟦 And also improving my skills with TypeScript and GoLang on a daily basis
 - 🎆 My 2024 Goals: Several; more acting and less talking
 - ⚡ Remote Jobs and Open Source Rock!
