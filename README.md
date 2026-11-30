@@ -1,7 +1,3 @@
-<p align="right">
-  <a href="README.pt.md">🇧🇷</a> - <a href="README.md">🇬🇧</a> - <a href="README.de.md">🇩🇪</a>
-</p>
-
 # Andrew Monteiro
 
 ### Senior Software Engineer [@Qubika](https://qubika.com/)
